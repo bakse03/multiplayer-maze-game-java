@@ -1,0 +1,36 @@
+---Game of: 2026-01-28 16:23 ---
+1. WINNER: HumanPlayer[name=Kacper] | gold: 64
+2. Player: HumanPlayer[name=Ilona] | gold: 23
+3. Player: HumanPlayer[name=Jan] | gold: 17
+4. Player: HumanPlayer[name=Sebastian] | gold: 0
+-------------------------------------
+---Game of: 2026-01-28 16:52 ---
+1. TIME UP - Player: HumanPlayer[name=Jan] | gold: 103
+2. TIME UP - Player: HumanPlayer[name=Kacper] | gold: 96
+3. Player: HumanPlayer[name=Ilona] | gold: 0
+4. Player: HumanPlayer[name=Sebastian] | gold: 0
+-------------------------------------
+---Game of: 2026-01-28 16:54 ---
+1. WINNER: HumanPlayer[name=Ilona] | gold: 31
+2. Player: HumanPlayer[name=Sebastian] | gold: 153
+3. Player: HumanPlayer[name=Jan] | gold: 0
+4. Player: HumanPlayer[name=Kacper] | gold: 44
+-------------------------------------
+---Game of: 2026-01-28 16:59 ---
+1. TIME UP - Player: HumanPlayer[name=Sebastian] | gold: 137
+2. TIME UP - Player: HumanPlayer[name=Kacper] | gold: 161
+3. Player: HumanPlayer[name=Jan] | gold: 0
+4. Player: HumanPlayer[name=Ilona] | gold: 0
+-------------------------------------
+---Game of: 2026-01-28 17:02 ---
+1. Player: HumanPlayer[name=Sebastian] | gold: 191
+2. Player: HumanPlayer[name=Kacper] | gold: 52
+3. Player: HumanPlayer[name=Jan] | gold: 0
+4. Player: HumanPlayer[name=Ilona] | gold: 0
+-------------------------------------
+---Game of: 2026-01-28 18:49 ---
+1. WINNER: HumanPlayer[name=Jan] | gold: 13
+2. Player: HumanPlayer[name=Sebastian] | gold: 0
+3. Player: HumanPlayer[name=Ilona] | gold: 7
+4. Player: HumanPlayer[name=Kacper] | gold: 96
+-------------------------------------

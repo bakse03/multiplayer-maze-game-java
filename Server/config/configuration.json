@@ -1,0 +1,44 @@
+{
+  "known": [
+    {
+      "authorize": {
+        "type": "A",
+        "key": "key1"
+      },
+      "player": {
+        "type": "P",
+        "name": "Sebastian"
+      }
+    },
+    {
+      "authorize": {
+        "type": "A",
+        "key": "key2"
+      },
+      "player": {
+        "type": "P",
+        "name": "Kacper"
+      }
+    },
+    {
+      "authorize": {
+        "type": "A",
+        "key": "key3"
+      },
+      "player": {
+        "type": "P",
+        "name": "Ilona"
+      }
+    },
+    {
+      "authorize": {
+        "type": "A",
+        "key": "key4"
+      },
+      "player": {
+        "type": "P",
+        "name": "Jan"
+      }
+    }
+  ]
+}
